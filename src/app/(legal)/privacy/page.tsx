@@ -36,7 +36,7 @@ export default function PrivacyPage() {
         <>
             <h1>Privacy Policy</h1>
             <p>
-                <em>Effective {EFFECTIVE_DATE_DISPLAY}.</em>
+                <em>Effective {EFFECTIVE_DATE_DISPLAY}. Date-only update January 1, 2027.</em>
             </p>
             <p>
                 This policy explains how we handle personal data on the hosted
