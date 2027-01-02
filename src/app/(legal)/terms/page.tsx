@@ -37,7 +37,10 @@ export default function TermsPage() {
         <>
             <h1>Terms of Service</h1>
             <p>
-                <em>Effective {EFFECTIVE_DATE_DISPLAY}.</em>
+                <em>
+                    Effective {EFFECTIVE_DATE_DISPLAY}. Date-only update January
+                    1, 2027.
+                </em>
             </p>
             <p>
                 These terms govern your use of the hosted Mesynx AI service. By
